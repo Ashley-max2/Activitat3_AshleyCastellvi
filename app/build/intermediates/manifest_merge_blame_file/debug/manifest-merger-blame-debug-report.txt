@@ -1,0 +1,103 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.act3mobil_ashleycastellvi"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="32" />
+9-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml
+10
+11    <application
+11-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:5:5-37:19
+12        android:allowBackup="true"
+12-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:6:9-35
+13        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+13-->[androidx.core:core:1.7.0] C:\Users\User\.gradle\caches\transforms-3\9df45a95e4e06a011612ef3452b5826c\transformed\core-1.7.0\AndroidManifest.xml:24:18-86
+14        android:dataExtractionRules="@xml/data_extraction_rules"
+14-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:7:9-65
+15        android:debuggable="true"
+16        android:fullBackupContent="@xml/backup_rules"
+16-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:8:9-54
+17        android:icon="@mipmap/ic_launcher"
+17-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:9:9-43
+18        android:label="Actividad 3 Ashley"
+18-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:10:9-43
+19        android:roundIcon="@mipmap/ic_launcher_round"
+19-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:11:9-54
+20        android:supportsRtl="true"
+20-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:12:9-35
+21        android:testOnly="true"
+22        android:theme="@style/Theme.AppCompat.Light.DarkActionBar" >
+22-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:13:9-67
+23        <activity
+23-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:16:9-23:20
+24            android:name="com.example.act3mobil_ashleycastellvi.MainActivity"
+24-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:17:13-41
+25            android:exported="true" >
+25-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:18:13-36
+26            <intent-filter>
+26-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:19:13-22:29
+27                <action android:name="android.intent.action.MAIN" />
+27-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:20:17-69
+27-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:20:25-66
+28
+29                <category android:name="android.intent.category.LAUNCHER" />
+29-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:21:17-77
+29-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:21:27-74
+30            </intent-filter>
+31        </activity>
+32
+33        <!-- Ejercicio 11 -->
+34        <activity android:name="com.example.act3mobil_ashleycastellvi.Ejercicio11Activity" />
+34-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:26:9-57
+34-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:26:19-54
+35
+36        <!-- Ejercicio 12 Menu y sub-pantallas -->
+37        <activity android:name="com.example.act3mobil_ashleycastellvi.Ejercicio12Activity" />
+37-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:29:9-57
+37-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:29:19-54
+38        <activity android:name="com.example.act3mobil_ashleycastellvi.Ejercicio12TableActivity" />
+38-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:30:9-62
+38-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:30:19-59
+39        <activity android:name="com.example.act3mobil_ashleycastellvi.Ejercicio12GridActivity" />
+39-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:31:9-61
+39-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:31:19-58
+40        <activity android:name="com.example.act3mobil_ashleycastellvi.Ejercicio12LinearActivity" />
+40-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:32:9-63
+40-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:32:19-60
+41
+42        <!-- Ejercicio 13 y 14 -->
+43        <activity android:name="com.example.act3mobil_ashleycastellvi.Ejercicio13Activity" />
+43-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:35:9-57
+43-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:35:19-54
+44        <activity android:name="com.example.act3mobil_ashleycastellvi.Ejercicio14Activity" />
+44-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:36:9-57
+44-->C:\Users\User\Desktop\Act3\app\src\main\AndroidManifest.xml:36:19-54
+45
+46        <provider
+46-->[androidx.emoji2:emoji2:1.0.0] C:\Users\User\.gradle\caches\transforms-3\890798958823e1ddb9191fb82e555b3f\transformed\emoji2-1.0.0\AndroidManifest.xml:26:9-34:20
+47            android:name="androidx.startup.InitializationProvider"
+47-->[androidx.emoji2:emoji2:1.0.0] C:\Users\User\.gradle\caches\transforms-3\890798958823e1ddb9191fb82e555b3f\transformed\emoji2-1.0.0\AndroidManifest.xml:27:13-67
+48            android:authorities="com.example.act3mobil_ashleycastellvi.androidx-startup"
+48-->[androidx.emoji2:emoji2:1.0.0] C:\Users\User\.gradle\caches\transforms-3\890798958823e1ddb9191fb82e555b3f\transformed\emoji2-1.0.0\AndroidManifest.xml:28:13-68
+49            android:exported="false" >
+49-->[androidx.emoji2:emoji2:1.0.0] C:\Users\User\.gradle\caches\transforms-3\890798958823e1ddb9191fb82e555b3f\transformed\emoji2-1.0.0\AndroidManifest.xml:29:13-37
+50            <meta-data
+50-->[androidx.emoji2:emoji2:1.0.0] C:\Users\User\.gradle\caches\transforms-3\890798958823e1ddb9191fb82e555b3f\transformed\emoji2-1.0.0\AndroidManifest.xml:31:13-33:52
+51                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+51-->[androidx.emoji2:emoji2:1.0.0] C:\Users\User\.gradle\caches\transforms-3\890798958823e1ddb9191fb82e555b3f\transformed\emoji2-1.0.0\AndroidManifest.xml:32:17-75
+52                android:value="androidx.startup" />
+52-->[androidx.emoji2:emoji2:1.0.0] C:\Users\User\.gradle\caches\transforms-3\890798958823e1ddb9191fb82e555b3f\transformed\emoji2-1.0.0\AndroidManifest.xml:33:17-49
+53            <meta-data
+53-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\User\.gradle\caches\transforms-3\98559743d14cc19cc4c8b0530b0c3c74\transformed\lifecycle-process-2.4.0\AndroidManifest.xml:31:13-33:52
+54                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+54-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\User\.gradle\caches\transforms-3\98559743d14cc19cc4c8b0530b0c3c74\transformed\lifecycle-process-2.4.0\AndroidManifest.xml:32:17-78
+55                android:value="androidx.startup" />
+55-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\User\.gradle\caches\transforms-3\98559743d14cc19cc4c8b0530b0c3c74\transformed\lifecycle-process-2.4.0\AndroidManifest.xml:33:17-49
+56        </provider>
+57    </application>
+58
+59</manifest>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <!-- CAJA ROSA (Arriba Derecha) -->
+    <!-- Mide 100x100 dp, anclada a top y a right -->
+    <TextView
+        android:id="@+id/cajaArribaDerecha"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentTop="true"
+        android:background="#E91E63" />
+
+    <!-- CAJA MORADA (Arriba Centro) -->
+    <!-- Al no usar alignParentLeft y darle un tamaño fijo de 140dp, dejas el hueco libre arriba a la izquierda -->
+    <TextView
+        android:id="@+id/cajaArribaCentro"
+        android:layout_width="150dp"
+        android:layout_height="100dp"
+        android:layout_alignParentTop="true"
+        android:layout_toLeftOf="@id/cajaArribaDerecha"
+        android:layout_marginRight="4dp"
+        android:background="#673AB7" />
+
+    <!-- CAJA NARANJA (Abajo Izquierda) -->
+    <!-- Mide 140x160 dp, anclada a bottom y left -->
+    <TextView
+        android:id="@+id/cajaAbajoIzquierda"
+        android:layout_width="140dp"
+        android:layout_height="160dp"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentBottom="true"
+        android:background="#FFA000" />
+
+    <!-- CAJA ROJA (Abajo Derecha) -->
+    <!-- Se alinea a la parte de arriba y de abajo de la caja naranja, para que tengan la misma altura, y ocupa todo a la derecha -->
+    <TextView
+        android:id="@+id/cajaAbajoDerecha"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignTop="@id/cajaAbajoIzquierda"
+        android:layout_alignBottom="@id/cajaAbajoIzquierda"
+        android:layout_toRightOf="@id/cajaAbajoIzquierda"
+        android:layout_marginLeft="4dp"
+        android:background="#F50057" />
+
+    <!-- CAJA VERDE (Centro) -->
+    <!-- Usa "below" de la caja de arriba y "above" de la caja de abajo.
+         Asi RelativeLayout calcula el tamaño del espacio del medio automáticamente (sus proporciones). -->
+    <TextView
+        android:id="@+id/cajaCentro"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/cajaArribaDerecha"
+        android:layout_above="@id/cajaAbajoIzquierda"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        android:background="#26A69A" />
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="Volver"/>
+
+</RelativeLayout>
