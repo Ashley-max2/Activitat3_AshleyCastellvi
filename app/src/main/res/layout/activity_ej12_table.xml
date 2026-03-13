@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#DDDDDD"
+    android:gravity="center">
+    
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:stretchColumns="*"
+        android:background="#FFFFFF"
+        android:padding="4dp">
+
+        <TableRow android:layout_marginBottom="4dp">
+            <TextView
+                android:layout_height="80dp"
+                android:background="#6200EE"
+                android:layout_marginEnd="4dp"/>
+            <TextView
+                android:layout_height="80dp"
+                android:background="#6200EE"
+                android:layout_marginEnd="4dp"/>
+            <TextView
+                android:layout_height="80dp"
+                android:background="#6200EE" />
+        </TableRow>
+
+        <TableRow android:layout_marginBottom="4dp">
+            <TextView
+                android:layout_span="3"
+                android:layout_height="80dp"
+                android:background="#6200EE" />
+        </TableRow>
+
+        <TableRow>
+            <TextView
+                android:layout_span="2"
+                android:layout_height="80dp"
+                android:background="#6200EE"
+                android:layout_marginEnd="4dp"/>
+            <TextView
+                android:layout_column="2"
+                android:layout_height="80dp"
+                android:background="#6200EE" />
+        </TableRow>
+
+    </TableLayout>
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Volver"
+        android:layout_marginTop="20dp"/>
+
+</LinearLayout>
